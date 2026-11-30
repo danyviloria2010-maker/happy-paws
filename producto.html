@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ficha de un accesorio de Happy Paws.">
+  <meta name="theme-color" content="#9DCCE4">
+  <title>Producto · Happy Paws</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pagina="ficha">
+  <div class="carga" id="carga" role="status" aria-live="polite">
+    <div class="carga-escena" aria-hidden="true">
+      <svg class="escena" viewBox="0 0 320 230">
+        <circle class="chispa chispa-a" cx="42" cy="46" r="7" fill="#FAC9D9"/>
+        <circle class="chispa chispa-b" cx="278" cy="58" r="6" fill="#FFF38A"/>
+        <circle class="chispa chispa-c" cx="286" cy="156" r="5" fill="#FF8F94"/>
+        <circle class="chispa chispa-d" cx="36" cy="148" r="4" fill="#FFF38A"/>
+        <g class="soporte">
+          <rect x="86" y="168" width="8" height="34" rx="4" fill="#96DCCD"/>
+          <rect x="226" y="168" width="8" height="34" rx="4" fill="#96DCCD"/>
+          <rect x="64" y="196" width="192" height="14" rx="7" fill="#96DCCD"/>
+        </g>
+        <g class="rueda">
+          <circle cx="160" cy="108" r="74" fill="none" stroke="#B4B5DF" stroke-width="12"/>
+          <circle cx="160" cy="108" r="54" fill="none" stroke="#D7D8F1" stroke-width="4"/>
+          <g stroke="#B4B5DF" stroke-width="3" stroke-linecap="round">
+            <line x1="160" y1="40" x2="160" y2="176"/>
+            <line x1="92" y1="108" x2="228" y2="108"/>
+            <line x1="112" y1="60" x2="208" y2="156"/>
+            <line x1="208" y1="60" x2="112" y2="156"/>
+          </g>
+          <circle cx="160" cy="108" r="7" fill="#B4B5DF"/>
+        </g>
+        <g class="hamster">
+          <ellipse class="pata pata-atras" cx="128" cy="146" rx="8" ry="13" fill="#C4A574"/>
+          <ellipse class="cola" cx="118" cy="124" rx="11" ry="7" fill="#C4A574"/>
+          <ellipse class="cuerpo" cx="156" cy="126" rx="34" ry="24" fill="#E7C9A4"/>
+          <ellipse cx="156" cy="134" rx="20" ry="13" fill="#FFF8F0"/>
+          <ellipse class="pata pata-delante" cx="174" cy="148" rx="7" ry="12" fill="#E7C9A4"/>
+          <g class="cabeza">
+            <circle cx="186" cy="110" r="18" fill="#E7C9A4"/>
+            <ellipse cx="174" cy="94" rx="7" ry="10" fill="#C4A574"/>
+            <ellipse cx="196" cy="92" rx="7" ry="10" fill="#C4A574"/>
+            <ellipse cx="174" cy="96" rx="3.2" ry="5" fill="#FAC9D9"/>
+            <ellipse cx="196" cy="94" rx="3.2" ry="5" fill="#FAC9D9"/>
+            <circle cx="180" cy="110" r="1.8" fill="#333333"/>
+            <circle cx="192" cy="109" r="1.8" fill="#333333"/>
+            <ellipse cx="186" cy="117" rx="3.5" ry="2.4" fill="#FF8F94"/>
+            <circle cx="200" cy="114" r="3.2" fill="#FFF38A"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <p class="carga-marca">Happy Paws</p>
+    <p class="carga-texto">Preparando algo increíble para tu mascota<span class="puntos" aria-hidden="true"><i></i><i></i><i></i></span></p>
+  </div>
+
+  <a class="saltar" href="#ficha">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="cabecera-interior">
+      <a class="marca" href="index.html">
+        <img src="assets/images/logo.svg" alt="" width="22" height="22">
+        <strong>Happy Paws</strong>
+      </a>
+      <div class="acciones">
+        <button class="icono" id="btn-buscar" type="button" aria-expanded="false" aria-controls="buscador">
+          <span class="sr-only">Abrir el buscador</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22">
+            <circle cx="10.5" cy="10.5" r="6.25" fill="none" stroke="#333333" stroke-width="1.6"/>
+            <path d="M15.2 15.2L20 20" stroke="#333333" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button class="icono" id="btn-favoritos" type="button" aria-controls="panel-favoritos">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22">
+            <path d="M12 19.2s-6.2-3.8-8.2-7.4C2.2 9.2 3.4 6.4 6.2 6.1c1.6-.2 3 .7 3.8 2 0.8-1.3 2.2-2.2 3.8-2 2.8.3 4 3.1 2.4 5.7-2 3.6-6.2 7.4-6.2 7.4z" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+          <span class="badge" id="cuenta-favoritos" data-vacio="true">0</span>
+        </button>
+        <button class="icono" id="btn-carrito" type="button" aria-controls="panel-carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22">
+            <path d="M6.5 8h11l-.8 10.2a1 1 0 0 1-1 .8H8.3a1 1 0 0 1-1-.8L6.5 8z" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9 8V7.2a3 3 0 0 1 6 0V8" fill="none" stroke="#333333" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span class="badge" id="cuenta-carrito" data-vacio="true">0</span>
+        </button>
+        <button class="icono icono-menu" id="btn-menu" type="button" aria-expanded="false" aria-controls="nav-principal">
+          <span class="sr-only">Abrir menú</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22">
+            <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="#333333" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <form class="buscador" id="buscador" role="search" hidden>
+        <label class="sr-only" for="campo-busqueda">Buscar productos</label>
+        <input id="campo-busqueda" type="search" name="q" placeholder="Buscar arnés, cama, juguete…" autocomplete="off">
+      </form>
+      <nav class="nav" id="nav-principal" aria-label="Secciones">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="index.html#categorias">Categorías</a>
+        <a href="index.html#destacados">Favoritos</a>
+        <a href="index.html#productos">Catálogo</a>
+        <a href="index.html#nosotros">La tienda</a>
+        <a href="index.html#opiniones">Opiniones</a>
+        <a href="index.html#contacto">Redactar opinión</a>
+      </nav>
+    </div>
+  </header>
+
+  <noscript>
+    <style>#carga { display: none; }</style>
+    <p class="aviso-js">Activa JavaScript para ver la ficha, los favoritos y el carrito.</p>
+  </noscript>
+
+  <main class="contenedor seccion" id="ficha">
+    <nav class="miga" aria-label="Ruta">
+      <a href="index.html">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <a id="miga-categoria" href="index.html#productos">Catálogo</a>
+      <span aria-hidden="true">/</span>
+      <span id="miga-producto">Producto</span>
+    </nav>
+
+    <div class="ficha-grid">
+      <div>
+        <div class="ficha-marco sin-foto">
+          <img id="ficha-foto" alt="" width="900" height="900">
+          <p class="pendiente">Imagen pendiente</p>
+          <button class="btn-lupa" type="button" data-accion="ampliar" hidden>
+            <span class="sr-only">Ampliar fotografía</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16">
+              <circle cx="10.5" cy="10.5" r="5.5" fill="none" stroke="#333" stroke-width="1.6"/>
+              <path d="M14.6 14.6L19 19" stroke="#333" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <div class="ficha-miniaturas" id="ficha-miniaturas" hidden></div>
+      </div>
+
+      <div class="ficha-datos">
+        <p class="ficha-categoria" id="ficha-categoria"></p>
+        <h1 id="ficha-nombre">Accesorio</h1>
+        <p class="ficha-precio" id="ficha-precio"></p>
+        <p id="ficha-descripcion"></p>
+
+        <div id="bloque-caracteristicas">
+          <h2>Características</h2>
+          <ul id="ficha-caracteristicas"></ul>
+        </div>
+
+        <h2>Materiales</h2>
+        <p id="ficha-materiales"></p>
+        <h2>Cuidado</h2>
+        <p id="ficha-cuidado"></p>
+
+        <div id="bloque-tallas">
+          <h2>Talla</h2>
+          <div class="opciones" id="ficha-tallas" role="group" aria-label="Talla"></div>
+        </div>
+        <div id="bloque-colores" hidden>
+          <h2>Color</h2>
+          <div class="opciones" id="ficha-colores" role="group" aria-label="Color"></div>
+        </div>
+
+        <div class="compra-fila">
+          <div class="cantidad-ficha">
+            <button type="button" id="menos-ficha" aria-label="Reducir cantidad">−</button>
+            <span id="cantidad-ficha">1</span>
+            <button type="button" id="mas-ficha" aria-label="Aumentar cantidad">+</button>
+          </div>
+          <button class="btn btn-principal" id="btn-anadir-ficha" type="button">Añadir al carrito</button>
+          <button class="btn btn-secundario" id="btn-favorito-ficha" type="button" aria-pressed="false">Añadir a favoritos</button>
+        </div>
+        <p><a class="btn btn-secundario ficha-volver" href="index.html#productos">Volver al catálogo</a></p>
+      </div>
+    </div>
+
+    <section class="seccion" id="bloque-relacionados">
+      <h2 class="titulo-centro">Productos relacionados</h2>
+      <div class="rejilla-relacionados" id="ficha-relacionados"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p class="pie-legal">© 2026 Happy Paws</p>
+  </footer>
+
+  <div class="panel" id="panel-favoritos" hidden>
+    <div class="panel-fondo" data-cerrar="favoritos"></div>
+    <div class="panel-caja" role="dialog" aria-modal="true" aria-labelledby="titulo-favoritos">
+      <header class="panel-cabecera">
+        <h2 id="titulo-favoritos">Favoritos</h2>
+        <button class="panel-cerrar" type="button" data-cerrar="favoritos" aria-label="Cerrar favoritos">×</button>
+      </header>
+      <div class="panel-cuerpo">
+        <p class="nota-simulacion">Se guardan en este navegador con localStorage. No crean una cuenta.</p>
+        <ul class="lista-panel" id="lista-favoritos"></ul>
+        <div class="vacio-panel" id="favoritos-vacio" hidden>
+          <img src="assets/images/huella.svg" alt="" width="48" height="48">
+          <p>Todavía no hay favoritos. El corazón de cada tarjeta los guarda aquí.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" id="panel-carrito" hidden>
+    <div class="panel-fondo" data-cerrar="carrito"></div>
+    <div class="panel-caja" role="dialog" aria-modal="true" aria-labelledby="titulo-carrito">
+      <header class="panel-cabecera">
+        <h2 id="titulo-carrito">Carrito</h2>
+        <button class="panel-cerrar" type="button" data-cerrar="carrito" aria-label="Cerrar carrito">×</button>
+      </header>
+      <div class="panel-cuerpo">
+        <p class="nota-simulacion">Puedes cambiar las cantidades antes de pedir.</p>
+        <div class="aviso-pedido" id="aviso-pedido" hidden role="status"></div>
+        <ul class="lista-panel" id="lista-carrito"></ul>
+        <div class="vacio-panel" id="carrito-vacio" hidden>
+          <img src="assets/images/huella.svg" alt="" width="48" height="48">
+          <p>El carrito está vacío. Explora el catálogo y añade lo que te haga gracia.</p>
+          <button class="btn btn-secundario" type="button" data-cerrar="carrito" data-ir="productos">Ir al catálogo</button>
+        </div>
+      </div>
+      <footer class="panel-pie">
+        <p class="envio">Envío: 0,00 €</p>
+        <p class="total-linea">Total <strong id="total-carrito">0,00 €</strong></p>
+        <button class="btn btn-principal" id="btn-simular" type="button">Hacer pedido</button>
+      </footer>
+    </div>
+  </div>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+  <div class="luz" id="luz" hidden>
+    <div class="luz-fondo" data-cerrar-luz></div>
+    <div class="luz-caja" role="dialog" aria-modal="true" aria-label="Fotografía ampliada">
+      <button class="luz-cerrar" type="button" data-cerrar-luz aria-label="Cerrar la fotografía">×</button>
+      <img id="luz-img" alt="">
+    </div>
+  </div>
+
+  <template id="plantilla-favorito">
+    <li class="linea">
+      <div class="miniatura sin-foto">
+        <img alt="" width="72" height="72">
+        <span class="pendiente">Imagen pendiente</span>
+      </div>
+      <div class="linea-info">
+        <h3></h3>
+        <p class="linea-unitario"></p>
+        <div class="linea-acciones">
+          <button class="btn btn-principal btn-mini" type="button" data-accion="anadir">Al carrito</button>
+          <button class="btn-texto" type="button" data-accion="quitar-favorito">Quitar</button>
+        </div>
+      </div>
+    </li>
+  </template>
+
+  <template id="plantilla-linea">
+    <li class="linea">
+      <div class="miniatura sin-foto">
+        <img alt="" width="72" height="72">
+        <span class="pendiente">Imagen pendiente</span>
+      </div>
+      <div class="linea-info">
+        <h3></h3>
+        <p class="linea-unitario"></p>
+        <div class="cantidad">
+          <button type="button" data-accion="menos" aria-label="Reducir cantidad">−</button>
+          <span class="cantidad-num">1</span>
+          <button type="button" data-accion="mas" aria-label="Aumentar cantidad">+</button>
+        </div>
+      </div>
+      <div class="linea-lado">
+        <p class="linea-total"></p>
+        <button class="btn-texto" type="button" data-accion="eliminar">Quitar</button>
+      </div>
+    </li>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
