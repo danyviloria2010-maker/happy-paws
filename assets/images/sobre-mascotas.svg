@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-labelledby="t">
+  <title id="t">Perro y gato asomándose a un mostrador de Happy Paws</title>
+  <ellipse cx="250" cy="70" rx="70" ry="46" fill="#FFF38A"/>
+  <ellipse cx="400" cy="120" rx="80" ry="56" fill="#9DCCE4"/>
+  <!-- Cabezas detrás del mostrador. -->
+  <g stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="150" cy="168" r="58" fill="#FFF38A"/>
+    <ellipse cx="112" cy="150" rx="20" ry="34" transform="rotate(-24 112 150)" fill="#FAC9D9"/>
+    <ellipse cx="186" cy="142" rx="18" ry="30" transform="rotate(18 186 142)" fill="#FFF38A"/>
+    <circle cx="136" cy="162" r="5" fill="#333333" stroke="none"/>
+    <circle cx="170" cy="160" r="5" fill="#333333" stroke="none"/>
+    <ellipse cx="128" cy="186" rx="16" ry="12" fill="#FFFFFF"/>
+    <ellipse cx="114" cy="186" rx="6" ry="5" fill="#333333" stroke="none"/>
+    <path d="M120 196c8 6 16 6 24 0" fill="none"/>
+    <circle cx="360" cy="156" r="50" fill="#FFFFFF"/>
+    <path d="M328 132l14-46 22 40" fill="#FFFFFF"/>
+    <path d="M372 126l18-46 24 48" fill="#FFFFFF"/>
+    <path d="M334 124l8-22 10 18" fill="#B4B5DF" stroke="none"/>
+    <path d="M380 118l12-26 12 28" fill="#B4B5DF" stroke="none"/>
+    <ellipse cx="344" cy="156" rx="5" ry="7" fill="#333333" stroke="none"/>
+    <ellipse cx="378" cy="154" rx="5" ry="7" fill="#333333" stroke="none"/>
+    <path d="M356 170l6 8 6-8" fill="#FAC9D9"/>
+    <path d="M348 182c8 6 16 6 22 0" fill="none"/>
+  </g>
+  <!-- Mostrador. -->
+  <path d="M28 230h464v120c0 22-18 36-40 36H68c-22 0-40-14-40-36z" fill="#FFFFFF" stroke="#333333" stroke-width="3"/>
+  <path d="M28 230h464v28H28z" fill="#FAC9D9" stroke="#333333" stroke-width="3"/>
+  <g stroke="#333333" stroke-width="3">
+    <ellipse cx="150" cy="292" rx="36" ry="16" fill="#FFFFFF"/>
+    <ellipse cx="150" cy="292" rx="24" ry="9" fill="#9DCCE4"/>
+    <circle cx="250" cy="286" r="26" fill="#FFF38A"/>
+    <path d="M232 276c12 10 26 10 36 0" fill="none" stroke="#FAC9D9" stroke-width="5"/>
+    <rect x="320" y="270" width="70" height="36" rx="16" fill="#B4B5DF"/>
+    <circle cx="392" y="288" r="6" fill="#FFF38A"/>
+  </g>
+  <!-- Pata apoyada en el mostrador. -->
+  <g fill="#333333">
+    <ellipse cx="86" cy="214" rx="7" ry="9" transform="rotate(-20 86 214)"/>
+    <ellipse cx="102" cy="206" rx="6" ry="9"/>
+    <ellipse cx="118" cy="206" rx="6" ry="9"/>
+    <ellipse cx="132" cy="216" rx="7" ry="9" transform="rotate(18 132 216)"/>
+    <path d="M110 246c-10-6-16-12-16-18 0-4 3-6 6-6 2 0 4 1 8 4 3-3 5-4 8-4 3 0 6 2 6 6 0 6-6 12-12 18z"/>
+  </g>
+</svg>
